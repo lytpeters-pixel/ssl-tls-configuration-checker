@@ -1,0 +1,1 @@
+{"minimum_version": "TLSv1.1", "tls12_ciphers": ["AES128-SHA"]}
