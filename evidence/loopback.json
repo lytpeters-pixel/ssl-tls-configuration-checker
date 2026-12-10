@@ -1,0 +1,15 @@
+{
+  "source": "verified_loopback_handshake",
+  "tls_library": "LibreSSL 2.8.3",
+  "identity": "localhost",
+  "verified": true,
+  "negotiated_protocol": "TLSv1.2",
+  "negotiated_cipher": "ECDHE-RSA-CHACHA20-POLY1305",
+  "cipher_secret_bits": 256,
+  "certificate_renewal": {
+    "expires_at_utc": "2027-01-24T04:42:51+00:00",
+    "whole_days_remaining": 44,
+    "warning_threshold_days": 30,
+    "status": "pass"
+  }
+}

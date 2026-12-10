@@ -1,0 +1,15 @@
+{
+  "source": "declared_configuration",
+  "checks": {
+    "protocol_floor": {
+      "status": "pass",
+      "declared": "TLSv1.2",
+      "recommendation": "Set TLS 1.2 or later and validate approved client compatibility."
+    },
+    "tls12_cipher_baseline": {
+      "status": "pass",
+      "outside_baseline": [],
+      "recommendation": "Compare enabled TLS 1.2 suites to the approved deployment policy."
+    }
+  }
+}
