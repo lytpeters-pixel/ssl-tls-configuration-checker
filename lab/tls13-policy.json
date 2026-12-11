@@ -1,0 +1,1 @@
+{"minimum_version": "TLSv1.2", "maximum_version": "TLSv1.3", "tls12_ciphers": ["ECDHE-RSA-AES128-GCM-SHA256"]}
