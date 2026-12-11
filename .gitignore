@@ -4,3 +4,7 @@ __pycache__/
 .venv/
 .coverage
 .pytest_cache/
+.env
+.env.*
+*.key
+*.pem

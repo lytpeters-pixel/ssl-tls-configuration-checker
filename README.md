@@ -39,3 +39,19 @@ Explain how proof of one negotiated combination differs from proof of the full s
 ## Provenance
 
 AI-assisted implementation, documentation and test execution for Peter Olaitan's portfolio. Peter's independent reproduction and review are pending.
+
+## Upgrade verification
+
+Declared manifests can include a protocol ceiling. Reversed bounds fail input validation, and renewal output distinguishes expiry from an approaching warning threshold. The live view records the verified leaf SHA-256 fingerprint. Loopback tests cover untrusted issuer and mismatched identity in addition to the successful handshake. The [modern manifest](lab/tls13-policy.json) is declared configuration evidence.
+
+```sh
+python3 -m tls_checker config lab/tls13-policy.json
+python3 -m lab.demo
+```
+
+```mermaid
+flowchart LR
+    A[Declared JSON or localhost certificate] --> B[Validation or verified handshake] --> C[Protocol and renewal checks] --> D[Structured evidence]
+```
+
+[Current test transcript](evidence/test-run.txt)
