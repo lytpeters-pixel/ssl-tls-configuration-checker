@@ -1,0 +1,16 @@
+{
+  "source": "verified_loopback_handshake",
+  "tls_library": "OpenSSL 3.5.9 29 Sep 2026",
+  "identity": "localhost",
+  "verified": true,
+  "leaf_sha256": "3491b51368e24065de238358c015f155b05b5840e96770df14ab2261aad48dfe",
+  "negotiated_protocol": "TLSv1.3",
+  "negotiated_cipher": "TLS_AES_256_GCM_SHA384",
+  "cipher_secret_bits": 256,
+  "certificate_renewal": {
+    "expires_at_utc": "2027-01-24T05:36:22+00:00",
+    "whole_days_remaining": 44,
+    "warning_threshold_days": 30,
+    "status": "pass"
+  }
+}
