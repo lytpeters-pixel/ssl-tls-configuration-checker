@@ -75,3 +75,13 @@ class LoopbackTests(unittest.TestCase):
     def test_mismatched_identity_fails(self):
         with self.assertRaises(ssl.SSLCertVerificationError):
             self.check_fixture("other.invalid")
+
+
+    def test_untrusted_certificate_fails_even_with_matching_san(self):
+        with local_certificate() as (server_cert, server_key), local_certificate() as (unrelated_ca, _):
+            try:
+                with one_connection(server_cert, server_key) as (port, _):
+                    with self.assertRaises(ssl.SSLCertVerificationError):
+                        observe_loopback(port, unrelated_ca)
+            except PermissionError:
+                self.skipTest("execution environment blocks loopback sockets")
